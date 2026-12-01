@@ -17,8 +17,10 @@
 		};
 	};
 
-	glidepoint_listener {
-		compatible = "zmk,input-listener";
-		device = <&glidepoint_split>;
-	};
+    glidepoint_listener: glidepoint_listener {
+        compatible = "zmk,input-listener";
+        device = <&glidepoint_split>;
+    };
 };
+
+

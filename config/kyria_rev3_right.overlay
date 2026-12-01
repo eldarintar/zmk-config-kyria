@@ -35,3 +35,11 @@
 		primary-tap-enable;
 	};
 };
+
+/ {
+    glidepoint_listener: glidepoint_listener {
+        compatible = "zmk,input-listener";
+        status = "disabled";
+        device = <&glidepoint_split>;
+    };
+};
